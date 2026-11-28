@@ -227,20 +227,20 @@ Run negative-path tests only in disposable environments. Do not run brute-force,
 
 ## Repository and documentation
 
-The default branch contains the frontend release; the deployed backend is maintained on the separate `zero-budget-deploy` branch. For the current backend implementation, follow the links to that branch rather than assuming both trees are identical.
+The default branch contains the approved frontend release and a synchronized review copy of the current backend. The deployed backend remains maintained on the separate `zero-budget-deploy` branch, whose deployment topology is intentionally distinct from `main`.
 
 | Path | Contents |
 | --- | --- |
 | [frontend/src/app](frontend/src/app/) | Browser interface |
-| [backend/api](https://github.com/ijin-003/VEILBENCH/tree/zero-budget-deploy/backend/api) | Coordinator and account routes |
-| [backend/mpc](https://github.com/ijin-003/VEILBENCH/tree/zero-budget-deploy/backend/mpc) | Party service, secure computation and replay state |
-| [backend/security](https://github.com/ijin-003/VEILBENCH/tree/zero-budget-deploy/backend/security) | Authentication and capability protection |
-| [backend/migrations](https://github.com/ijin-003/VEILBENCH/tree/zero-budget-deploy/backend/migrations) | Database schema migrations |
-| [backend/tests](https://github.com/ijin-003/VEILBENCH/tree/zero-budget-deploy/backend/tests) | Backend regression and integration tests |
-| [docs/quality-audit](https://github.com/ijin-003/VEILBENCH/tree/zero-budget-deploy/docs/quality-audit) | Earlier audit documentation; some pending statuses predate the latest evidence above |
+| [backend/api](backend/api/) | Coordinator and account routes |
+| [backend/mpc](backend/mpc/) | Party service, secure computation and replay state |
+| [backend/security](backend/security/) | Authentication and capability protection |
+| [backend/migrations](backend/migrations/) | Database schema migrations |
+| [backend/tests](backend/tests/) | Backend regression and integration tests |
+| [docs/quality-audit](docs/quality-audit/) | Backend audit documentation and test evidence |
 | [docs/](docs/) | Implementation, setup and deployment guides |
 
-Additional reading: [free-host deployment](https://github.com/ijin-003/VEILBENCH/blob/zero-budget-deploy/docs/ZERO_BUDGET_DEPLOYMENT.md), [founder workflow](docs/PHASE_2_FOUNDER_WORKFLOW.md), [production preparation](docs/PHASE_3_PRODUCTION_PREPARATION.md), [deployment runbook](docs/PHASE_4_DEPLOYMENT.md), [frontend dependency upgrade](frontend/DEPENDENCY_UPGRADE_NEXT16.md).
+Additional reading: [free-host deployment](docs/ZERO_BUDGET_DEPLOYMENT.md), [founder workflow](docs/PHASE_2_FOUNDER_WORKFLOW.md), [production preparation](docs/PHASE_3_PRODUCTION_PREPARATION.md), [deployment runbook](docs/PHASE_4_DEPLOYMENT.md), [frontend dependency upgrade](frontend/DEPENDENCY_UPGRADE_NEXT16.md).
 
 The final academic report PDF and presentation are prepared separately and are pending repository upload. The earlier [academic documentation draft #15](https://github.com/ijin-003/VEILBENCH/pull/15) is not the final submission.
 
