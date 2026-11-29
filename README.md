@@ -242,7 +242,13 @@ The default branch contains the approved frontend release and a synchronized rev
 
 Additional reading: [free-host deployment](docs/ZERO_BUDGET_DEPLOYMENT.md), [founder workflow](docs/PHASE_2_FOUNDER_WORKFLOW.md), [production preparation](docs/PHASE_3_PRODUCTION_PREPARATION.md), [deployment runbook](docs/PHASE_4_DEPLOYMENT.md), [frontend dependency upgrade](frontend/DEPENDENCY_UPGRADE_NEXT16.md).
 
-The final academic report PDF and presentation are prepared separately and are pending repository upload. The earlier [academic documentation draft #15](https://github.com/ijin-003/VEILBENCH/pull/15) is not the final submission.
+The final academic submission documents are available in [`docs/submission/`](docs/submission/):
+
+- [Revised technical report (PDF)](docs/submission/VEILBENCH_Technical_Report_Revised.pdf)
+- [Presentation (PPTX)](docs/submission/VEILBENCH_Presentation.pptx)
+- [Presentation (PDF)](docs/submission/VEILBENCH_Presentation.pdf)
+
+The earlier [academic documentation draft #15](https://github.com/ijin-003/VEILBENCH/pull/15) is not the final submission.
 
 ## References
 
